@@ -1,0 +1,6 @@
+{
+  "name": "chataapp",
+  "description": "A complete WhatsApp clone with number-based contacts, real conversation persistence, and context-aware AI replies using Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
